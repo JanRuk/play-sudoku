@@ -13,3 +13,8 @@
 
 # vscode
 **/.vscode/
+
+#nvim
+.classpath
+.project
+**/.settings/
